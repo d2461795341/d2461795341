@@ -1,24 +1,49 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0d1117&height=220&section=header&text=Kaijian%20Ding&fontSize=42&fontColor=58a6ff&fontAlignY=35&desc=Go%20%7C%20Cloud%20Native%20%7C%20Backend&descSize=16&descColor=8b949e&descAlignY=55&animation=fadeIn" />
+
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-header-light.svg" />
-  <img src="./assets/profile-header-dark.svg" alt="Kaijian Ding — Go · Cloud Native · Backend" width="100%" />
-</picture>
+[![GitHub](https://img.shields.io/badge/GitHub-d2461795341-181717?style=flat-square&logo=github)](https://github.com/d2461795341)
+[![Location](https://img.shields.io/badge/📍-Shenzhen-blue?style=flat-square)]()
+[![Company](https://img.shields.io/badge/@-Tencent-00D09C?style=flat-square)]()
 
 </div>
 
 ## About
 
-你好，我是 **Kaijian Ding**，一名关注 **Go、云原生与后端工程** 的开发者。
+Software engineer at **Tencent**, focused on **Go, cloud-native systems, and backend development**.
 
-我相信理解系统最好的方式，是从基础开始拆解问题、用清晰的代码验证想法，再把经验沉淀成可复用的工具。
+I learn best by building — turning ideas into tools, testing assumptions in code, and improving with every iteration.
 
-## Current Focus
+## Featured Projects
 
-- **Go & Backend** — 编写清晰、可靠的 Go 服务与开发工具。
-- **Cloud Native** — 学习 Kubernetes、基础设施与可组合的系统设计。
-- **Build to Learn** — 把笔记、实验和想法转化为可以运行的项目。
+<table>
+<tr>
+<td width="50%">
+
+### 🪨 Rocky Voice Synthesizer
+
+**Procedural Rocky alien voice synthesizer**
+
+Turns text into Rocky-style speech using deterministic mathematical synthesis, with no AI model or training data.
+
+[![Stars](https://img.shields.io/github/stars/d2461795341/rocky?style=flat-square&color=yellow)](https://github.com/d2461795341/rocky)
+[![Forks](https://img.shields.io/github/forks/d2461795341/rocky?style=flat-square&color=blue)](https://github.com/d2461795341/rocky)
+
+</td>
+<td width="50%">
+
+### 🧠 DFSP
+
+**Decomposed Fusion with Soft Prompt**
+
+Decomposes prompt features into state and object representations, then fuses them with image features for compositional zero-shot learning.
+
+[![Stars](https://img.shields.io/github/stars/d2461795341/mysp?style=flat-square&color=yellow)](https://github.com/d2461795341/mysp)
+[![Forks](https://img.shields.io/github/forks/d2461795341/mysp?style=flat-square&color=blue)](https://github.com/d2461795341/mysp)
+
+</td>
+</tr>
+</table>
 
 ## 3D Contribution Calendar
 
@@ -32,12 +57,22 @@
 
 </div>
 
+## Trophies
+
+<div align="center">
+
+[![Trophies](https://github-trophies.vercel.app/?username=d2461795341&theme=darkhub&no-frame=true&no-bg=true&column=6&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
+
+</div>
+
 ---
 
 <div align="center">
 
-**勤学潜习，始觉自新。**
+[![Profile Views](https://komarev.com/ghpvc/?username=d2461795341&color=58a6ff&style=flat-square&label=Profile+Views)](https://github.com/d2461795341)
 
-<sub>Kaijian Ding · @d2461795341</sub>
+*"Always learning. Always building."*
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0d1117&height=120&section=footer" />
