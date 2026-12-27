@@ -18,13 +18,6 @@
 <span>&emsp;&emsp;</span>
 </div>
 
-<details>
-<summary>Contribution Snake</summary>
-
-![Contribution snake](https://raw.githubusercontent.com/d2461795341/d2461795341/output/github-contribution-grid-snake-dark.svg)
-
-</details>
-
 <!--
 **d2461795341/d2461795341** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
