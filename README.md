@@ -30,6 +30,9 @@ Software engineer at **Tencent**, focused on **Go, cloud-native, and AI agent**.
 
 [![Profile Views](https://komarev.com/ghpvc/?username=d2461795341&color=58a6ff&style=flat-square&label=Profile+Views)](https://github.com/d2461795341)
 
+*you can outsource your thinking*<br />
+*but you cannot outsource your understanding*
+
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0d1117&height=120&section=footer" />
