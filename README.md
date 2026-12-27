@@ -10,40 +10,7 @@
 
 ## About
 
-Software engineer at **Tencent**, focused on **Go, cloud-native systems, and backend development**.
-
-I learn best by building — turning ideas into tools, testing assumptions in code, and improving with every iteration.
-
-## Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🪨 Rocky Voice Synthesizer
-
-**Procedural Rocky alien voice synthesizer**
-
-Turns text into Rocky-style speech using deterministic mathematical synthesis, with no AI model or training data.
-
-[![Stars](https://img.shields.io/github/stars/d2461795341/rocky?style=flat-square&color=yellow)](https://github.com/d2461795341/rocky)
-[![Forks](https://img.shields.io/github/forks/d2461795341/rocky?style=flat-square&color=blue)](https://github.com/d2461795341/rocky)
-
-</td>
-<td width="50%">
-
-### 🧠 DFSP
-
-**Decomposed Fusion with Soft Prompt**
-
-Decomposes prompt features into state and object representations, then fuses them with image features for compositional zero-shot learning.
-
-[![Stars](https://img.shields.io/github/stars/d2461795341/mysp?style=flat-square&color=yellow)](https://github.com/d2461795341/mysp)
-[![Forks](https://img.shields.io/github/forks/d2461795341/mysp?style=flat-square&color=blue)](https://github.com/d2461795341/mysp)
-
-</td>
-</tr>
-</table>
+Software engineer at **Tencent**, focused on **Go, cloud-native, and AI agent**.
 
 ## 3D Contribution Calendar
 
@@ -54,14 +21,6 @@ Decomposes prompt features into state and object representations, then fuses the
   <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
   <img src="./profile-3d-contrib/profile-night-view.svg" alt="Kaijian Ding's 3D GitHub contribution calendar" width="100%" />
 </picture>
-
-</div>
-
-## Trophies
-
-<div align="center">
-
-[![Trophies](https://github-trophies.vercel.app/?username=d2461795341&theme=darkhub&no-frame=true&no-bg=true&column=6&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
